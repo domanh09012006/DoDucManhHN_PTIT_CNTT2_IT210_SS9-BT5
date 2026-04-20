@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>RikkeiMall - I18N</title>
+    </head>
+    <body>
+        <nav>
+            <a href="?lang=en">English</a> |
+            <a href="?lang=ja">Japanese</a> |
+            <a href="?lang=ko">Korean</a>
+        </nav>
+        <h1 th:text="#{hello}"></h1>
+        <button th:text="#{cart}"></button>
+        <button th:text="#{promo}"></button>
+    </body>
+</html>
